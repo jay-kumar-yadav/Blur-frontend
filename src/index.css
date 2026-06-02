@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-blur-offwhite font-sans text-blur-black antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center border border-blur-black bg-blur-black px-8 py-3 text-[11px] font-medium uppercase tracking-widest text-white transition-colors hover:bg-transparent hover:text-blur-black;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center border border-blur-black bg-transparent px-8 py-3 text-[11px] font-medium uppercase tracking-widest text-blur-black transition-colors hover:bg-blur-black hover:text-white;
+  }
+
+  .section-eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-widest text-blur-muted;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-medium uppercase tracking-wide text-blur-black md:text-4xl lg:text-5xl;
+  }
+
+  .nav-link {
+    @apply text-[11px] font-medium uppercase tracking-widest text-blur-black transition-opacity hover:opacity-60;
+  }
+
+  .product-card-image {
+    @apply aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03];
+  }
+}
